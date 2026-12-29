@@ -9,11 +9,13 @@ int main() {
     float balance = 0.0f; 
     int choice = 0;
 
+    printf("***************************************\n");
     printf("***WELCOME TO THIS MINI BANK PROGRAM***");
+    printf("\n***************************************\n");
 
     do{
         printf("\nPress 1 to check your balance\n");
-        printf("\nPress 2 to depoist money\n");
+        printf("Press 2 to depoist money\n");
         printf("Press 3 to withdraw money\n");
         printf("Press 4 to exit the program\n");
         printf("Enter your choice here: ");
@@ -50,6 +52,7 @@ void checkbalance(float balance){
     printf("\nYour current balance is: Shs.%.2f", balance);
 
 }
+
 float depoist(float balance){
     float depoistamount = 0.0f;
     printf("\nEnter amount U would like to deposit: Shs.");
@@ -66,6 +69,7 @@ float depoist(float balance){
     }
     
 }
+
 float withdraw(float balance){
 
     float amount = 0.0f;
@@ -79,6 +83,7 @@ float withdraw(float balance){
     }
     else if (amount > balance) {
         printf("\n Insufficient funds, your current balance is Shs. %.2f", balance);
+        printf("\nPlease enter an amount less than or equal to your balance\n");
         return 0;
     }
     else {
